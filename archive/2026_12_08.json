@@ -1,0 +1,996 @@
+{
+  "mode": "daily",
+  "generated_at": "2026-12-08T11:31:52.472983+08:00",
+  "model": "qwen3.7-plus",
+  "papers": [
+    {
+      "id": "2612.05429",
+      "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+      "upvotes": 79,
+      "abstract": "We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer GPUs. Vidu S3-Avatar generates character videos from speech, text instructions, and visual references. Users can ask characters to move, handle objects, or change clothes and backgrounds during a stream. Vidu S3-Editing edits incoming video streams, covering clothing changes, style transfer, background replacement, subject replacement, local editing, and visual effects. Vidu S3-Game turns game descriptions into playable worlds: agents write and update the game code, while a streaming video model renders low-fidelity RGB gameplay in a chosen visual style. All three models support synchronized left- and right-eye views for spatial interaction. Starting December 7, 2026, the model weights will be available on Hugging Face (https://huggingface.co/GensPI/Vidu-S3) and the code on GitHub (https://github.com/shengshu-ai/Vidu-S3).",
+      "abstract_source": "huggingface",
+      "authors": [
+        {
+          "_id": "6b125c187e1cedfd32db7122",
+          "name": "Jintao Zhang",
+          "hidden": false
+        },
+        {
+          "_id": "6b125c187e1cedfd32db7123",
+          "name": "Kai Jiang",
+          "hidden": false
+        },
+        {
+          "_id": "6b125c187e1cedfd32db7124",
+          "name": "Jintao Chen",
+          "hidden": false
+        },
+        {
+          "_id": "6b125c187e1cedfd32db7125",
+          "name": "Deyuan Liu",
+          "hidden": false
+        },
+        {
+          "_id": "6b125c187e1cedfd32db7126",
+          "name": "Yaole Wang",
+          "hidden": false
+        },
+        {
+          "_id": "6b125c187e1cedfd32db7127",
+          "name": "Xu Wang",
+          "hidden": false
+        },
+        {
+          "_id": "6b125c187e1cedfd32db7128",
+          "name": "Jungang Li",
+          "hidden": false
+        },
+        {
+          "_id": "6b125c187e1cedfd32db7129",
+          "name": "Zinan Guo",
+          "hidden": false
+        },
+        {
+          "_id": "6b125c187e1cedfd32db712a",
+          "name": "Qi Jia",
+          "hidden": false
+        },
+        {
+          "_id": "6b125c187e1cedfd32db712b",
+          "name": "Kunyan Dai",
+          "hidden": false
+        },
+        {
+          "_id": "6b125c187e1cedfd32db712c",
+          "name": "Xiaohang Wang",
+          "hidden": false
+        },
+        {
+          "_id": "6b125c187e1cedfd32db712d",
+          "name": "Yangshuai Liu",
+          "hidden": false
+        },
+        {
+          "_id": "6b125c187e1cedfd32db712e",
+          "name": "Haopeng Jin",
+          "hidden": false
+        },
+        {
+          "_id": "6b125c187e1cedfd32db712f",
+          "name": "Jingjiang Zhou",
+          "hidden": false
+        },
+        {
+          "_id": "6b125c187e1cedfd32db7130",
+          "name": "Zikun Dai",
+          "hidden": false
+        },
+        {
+          "_id": "6b125c187e1cedfd32db7131",
+          "name": "Zhanqiang Zhang",
+          "hidden": false
+        },
+        {
+          "_id": "6b125c187e1cedfd32db7132",
+          "name": "Huimei Wu",
+          "hidden": false
+        },
+        {
+          "_id": "6b125c187e1cedfd32db7133",
+          "name": "Shuyue Xiong",
+          "hidden": false
+        },
+        {
+          "_id": "6b125c187e1cedfd32db7134",
+          "name": "Baijun Song",
+          "hidden": false
+        },
+        {
+          "_id": "6b125c187e1cedfd32db7135",
+          "name": "Xuanyi Liu",
+          "hidden": false
+        },
+        {
+          "_id": "6b125c187e1cedfd32db7136",
+          "name": "Siyu Tao",
+          "hidden": false
+        },
+        {
+          "_id": "6b125c187e1cedfd32db7137",
+          "name": "Haoxu Wang",
+          "hidden": false
+        },
+        {
+          "_id": "6b125c187e1cedfd32db7138",
+          "name": "Ran Li",
+          "hidden": false
+        },
+        {
+          "_id": "6b125c187e1cedfd32db7139",
+          "name": "Dechuang Chen",
+          "hidden": false
+        },
+        {
+          "_id": "6b125c187e1cedfd32db713a",
+          "name": "Yuji Wang",
+          "hidden": false
+        },
+        {
+          "_id": "6b125c187e1cedfd32db713b",
+          "name": "Mang Ning",
+          "hidden": false
+        },
+        {
+          "_id": "6b125c187e1cedfd32db713c",
+          "name": "Chengyang Ye",
+          "hidden": false
+        },
+        {
+          "_id": "6b125c187e1cedfd32db713d",
+          "user": {
+            "_id": "698b46f516cb93dfb85118d5",
+            "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/698b46f516cb93dfb85118d5/EcQ-2qxr4ZOuom5if5hZP.png",
+            "isPro": false,
+            "fullname": "Lei Zhao",
+            "user": "zlflly",
+            "type": "user",
+            "name": "zlflly"
+          },
+          "name": "Lei Zhao",
+          "status": "claimed_verified",
+          "statusLastChangedAt": "2026-12-07T16:45:05.121Z",
+          "hidden": false
+        },
+        {
+          "_id": "6b125c187e1cedfd32db713e",
+          "name": "Min Zhao",
+          "hidden": false
+        },
+        {
+          "_id": "6b125c187e1cedfd32db713f",
+          "name": "Hongzhou Zhu",
+          "hidden": false
+        },
+        {
+          "_id": "6b125c187e1cedfd32db7140",
+          "name": "Hengkai Tan",
+          "hidden": false
+        },
+        {
+          "_id": "6b125c187e1cedfd32db7141",
+          "name": "Zeyuan Wang",
+          "hidden": false
+        },
+        {
+          "_id": "6b125c187e1cedfd32db7142",
+          "name": "Chendong Xiang",
+          "hidden": false
+        },
+        {
+          "_id": "6b125c187e1cedfd32db7143",
+          "name": "Kaiwen Zheng",
+          "hidden": false
+        },
+        {
+          "_id": "6b125c187e1cedfd32db7144",
+          "name": "Zhijie Deng",
+          "hidden": false
+        },
+        {
+          "_id": "6b125c187e1cedfd32db7145",
+          "name": "Fan Bao",
+          "hidden": false
+        },
+        {
+          "_id": "6b125c187e1cedfd32db7146",
+          "name": "Jianfei Chen",
+          "hidden": false
+        },
+        {
+          "_id": "6b125c187e1cedfd32db7147",
+          "name": "Jun Zhu",
+          "hidden": false
+        }
+      ],
+      "published": "2026-12-03T00:00:00.000Z",
+      "paper_url": "https://arxiv.org/abs/2612.05429"
+    },
+    {
+      "id": "2612.05701",
+      "title": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
+      "upvotes": 25,
+      "abstract": "We introduce Levels of Embodied Intelligence (LoEI), a six-level framework that describes how deployed embodied systems acquire and retain capabilities. The levels range from programmed control to improvement of the learning process itself, with task breadth reported alongside learning autonomy. Operating experience can change policies, executable skills, or persistent memory. A retained skill can improve later behavior even when the underlying model weights stay fixed. Our evaluation protocol measures gains on tasks held out from practice across operating periods, using a matched control with the updated weights, skills, or memory held fixed to estimate the effect of the update. A reporting template traces each retained update to its source and records the human effort involved in practice, resets, and approval. We audited public evidence for 24 selected systems. The reports document different parts of the learning cycle, from months of experience collection to skill gains within individual sessions. No system in the sample had public evidence that met the full criteria for sustained autonomous improvement, mainly because physical runs were short or lacked matched controls. The roadmap proposes experiments to compare learning in service with further offline training, test retention of earlier skills through self-initiated learning cycles, and assess revised learning procedures on fresh learners facing unfamiliar tasks. The comparisons account for computation, robot time, and human assistance.",
+      "abstract_source": "huggingface",
+      "authors": [
+        {
+          "_id": "6b127a967e1cedfd32db7326",
+          "user": {
+            "_id": "6406db5cd684369027166986",
+            "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/6406db5cd684369027166986/Zl-orrGcbY0RbfjfKszn1.jpeg",
+            "isPro": false,
+            "fullname": "Shiyu Huang",
+            "user": "ShiyuHuang",
+            "type": "user",
+            "name": "ShiyuHuang"
+          },
+          "name": "Shiyu Huang",
+          "status": "claimed_verified",
+          "statusLastChangedAt": "2026-12-06T00:45:04.587Z",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db7327",
+          "name": "Junjie He",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db7328",
+          "name": "Lianrui Fan",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db7329",
+          "user": {
+            "_id": "692fa5d17ff1da99eb783dfb",
+            "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/692fa5d17ff1da99eb783dfb/BaNoldBJwe1NOBKE7YxvH.jpeg",
+            "isPro": false,
+            "fullname": "Qize Yu",
+            "user": "Skywalker0410",
+            "type": "user",
+            "name": "Skywalker0410"
+          },
+          "name": "Qize Yu",
+          "status": "claimed_verified",
+          "statusLastChangedAt": "2026-12-04T16:45:05.071Z",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db732a",
+          "name": "Zetian Song",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db732b",
+          "user": {
+            "_id": "66a0a3405c5e2a42a214c70f",
+            "avatarUrl": "/avatars/da4a6846ab74e926a2627d302d88f529.svg",
+            "isPro": false,
+            "fullname": "Wenxuan Song",
+            "user": "Wenxuan123",
+            "type": "user",
+            "name": "Wenxuan123"
+          },
+          "name": "Wenxuan Song",
+          "status": "claimed_verified",
+          "statusLastChangedAt": "2026-12-04T16:45:05.034Z",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db732c",
+          "name": "Ieng Hou U",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db732d",
+          "name": "Peiyan Li",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db732e",
+          "name": "Yifan Xie",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db732f",
+          "name": "Jinkun Liu",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db7330",
+          "name": "Wen-Tse Chen",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db7331",
+          "name": "Huixuan Cheng",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db7332",
+          "name": "Ji Xie",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db7333",
+          "user": {
+            "_id": "67cc5e0232aeea9209d35033",
+            "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/67cc5e0232aeea9209d35033/UFMuOu_GfHecZKJk1s1UL.jpeg",
+            "isPro": false,
+            "fullname": "YueChen",
+            "user": "YueChen0614",
+            "type": "user",
+            "name": "YueChen0614"
+          },
+          "name": "Yue Chen",
+          "status": "claimed_verified",
+          "statusLastChangedAt": "2026-12-04T16:45:05.026Z",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db7334",
+          "user": {
+            "_id": "67068275300b431e16cd24d7",
+            "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/67068275300b431e16cd24d7/Rv0mMgvDh9TDQp8oLqNLg.jpeg",
+            "isPro": false,
+            "fullname": "Yuran Wang",
+            "user": "wayrise",
+            "type": "user",
+            "name": "wayrise"
+          },
+          "name": "Yuran Wang",
+          "status": "claimed_verified",
+          "statusLastChangedAt": "2026-12-04T16:45:05.044Z",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db7335",
+          "user": {
+            "_id": "68f71bf7d92a2573e355055a",
+            "avatarUrl": "/avatars/c3fa3b321eb6e6457c1b6b9205728c5e.svg",
+            "isPro": false,
+            "fullname": "Kaixuan Wang",
+            "user": "kaixuanwang",
+            "type": "user",
+            "name": "kaixuanwang"
+          },
+          "name": "Kaixuan Wang",
+          "status": "claimed_verified",
+          "statusLastChangedAt": "2026-12-04T16:45:05.052Z",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db7336",
+          "name": "Hongming Chen",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db7337",
+          "user": {
+            "_id": "67ab112d3c8dbf552792285c",
+            "avatarUrl": "/avatars/e33afde49f9ab4f4c3fc07ec3a3e2ec6.svg",
+            "isPro": false,
+            "fullname": "Jiadi You",
+            "user": "YouJiadi",
+            "type": "user",
+            "name": "YouJiadi"
+          },
+          "name": "Jiadi You",
+          "status": "claimed_verified",
+          "statusLastChangedAt": "2026-12-04T16:45:05.061Z",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db7338",
+          "name": "Yiming Qin",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db7339",
+          "name": "Bowen Ping",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db733a",
+          "name": "Qiao Sun",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db733b",
+          "user": {
+            "_id": "66699aa8a33847217b5a49c7",
+            "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/noauth/u8Z-6U8U7ARXOpdBDI7Qm.png",
+            "isPro": false,
+            "fullname": "Weijie Wang",
+            "user": "lhmd",
+            "type": "user",
+            "name": "lhmd"
+          },
+          "name": "Weijie Wang",
+          "status": "claimed_verified",
+          "statusLastChangedAt": "2026-12-04T08:45:05.758Z",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db733c",
+          "name": "Wenbo Zhang",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db733d",
+          "name": "Feng Chen",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db733e",
+          "name": "Akide Liu",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db733f",
+          "name": "Biao Wu",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db7340",
+          "name": "Haoxiao Wang",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db7341",
+          "name": "Chenyangguang Zhang",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db7342",
+          "name": "Feng Tian",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db7343",
+          "name": "Huichi Zhou",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db7344",
+          "name": "Yuxuan Huang",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db7345",
+          "name": "Lihui Niu",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db7346",
+          "name": "Jiangyou Zhu",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db7347",
+          "name": "Junjia Xu",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db7348",
+          "name": "Shuai Chen",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db7349",
+          "name": "Hanwu Liu",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db734a",
+          "name": "Jiaqi Zhang",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db734b",
+          "name": "Zeyu Zhang",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db734c",
+          "name": "Chang Liu",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db734d",
+          "name": "Zexi Li",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db734e",
+          "name": "Yifei Sun",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db734f",
+          "name": "Zizhe Xu",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db7350",
+          "name": "Jie Hu",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db7351",
+          "user": {
+            "_id": "653862bdbe39573b3b247b44",
+            "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/653862bdbe39573b3b247b44/oMqOC4USbQlPX5HFLDXt6.jpeg",
+            "isPro": false,
+            "fullname": "Donny Chen",
+            "user": "donydchen",
+            "type": "user",
+            "name": "donydchen"
+          },
+          "name": "Donny Y. Chen",
+          "status": "claimed_verified",
+          "statusLastChangedAt": "2026-12-04T08:45:05.748Z",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db7352",
+          "name": "Jiawang Bian",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db7353",
+          "name": "Chenjia Bai",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db7354",
+          "name": "Mengdi Xu",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db7355",
+          "name": "Yan Huang",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db7356",
+          "name": "Bin Fang",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db7357",
+          "name": "Yao Mu",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db7358",
+          "name": "Zhongyu Li",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db7359",
+          "name": "Xinhu Zheng",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db735a",
+          "name": "Haoang Li",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db735b",
+          "name": "Hongsheng Li",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db735c",
+          "name": "Jeff Schneider",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db735d",
+          "name": "Wenbo Ding",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db735e",
+          "name": "Ping Luo",
+          "hidden": false
+        },
+        {
+          "_id": "6b127a967e1cedfd32db735f",
+          "name": "Baoqiu Cui",
+          "hidden": false
+        }
+      ],
+      "published": "2026-12-03T00:00:00.000Z",
+      "paper_url": "https://arxiv.org/abs/2612.05701"
+    },
+    {
+      "id": "2612.05662",
+      "title": "CoReSplat: Coverage-Aware Scaffold Refinement for Feed-Forward 3D Gaussian Splatting",
+      "upvotes": 10,
+      "abstract": "Query-based feed-forward 3D Gaussian reconstruction enables flexible primitive placement with a fixed query budget. Its effectiveness depends on allocating these queries to cover image observations and aggregating multi-view evidence through appropriate geometric relationships. We present CoReSplat, a Coverage-Aware Scaffold Refinement framework with two complementary designs. Angular Coverage Sampling (ACS) constructs a depth-derived scaffold by prioritizing large angular gaps across input views, promoting more even image-space coverage. Scene-Ray Geometric Attention (SRGA) uses Scene-Ray RoPE to encode relative scene layout through global positions in self-attention and query-image correspondence through camera-local directions in cross-attention, complemented by an angular bias. Queries refine Gaussian positions through 3D offsets scaled by local scaffold spacing, and the predicted centers update spatial references for appearance retrieval. This couples geometric refinement with evidence aggregation while maintaining a fixed primitive budget. On DL3DV-Benchmark, CoReSplat achieves the lowest LPIPS among evaluated methods in both pose-conditioned and pose-free settings with 2, 4, and 12 input views. In the pose-conditioned setting, it leads all three metrics at every input-view count and improves PSNR by 1.19-1.72 dB over the strongest baseline. Project page: https://zhroyn.github.io/coresplat_page",
+      "abstract_source": "huggingface",
+      "authors": [
+        {
+          "_id": "6b16485b6b47ddc4e3d42d2f",
+          "name": "Haoren Zheng",
+          "hidden": false
+        },
+        {
+          "_id": "6b16485b6b47ddc4e3d42d30",
+          "name": "Ruisi Zhao",
+          "hidden": false
+        },
+        {
+          "_id": "6b16485b6b47ddc4e3d42d31",
+          "name": "Zechuan Zhang",
+          "hidden": false
+        },
+        {
+          "_id": "6b16485b6b47ddc4e3d42d32",
+          "name": "Zongxin Yang",
+          "hidden": false
+        },
+        {
+          "_id": "6b16485b6b47ddc4e3d42d33",
+          "name": "Yi Yang",
+          "hidden": false
+        }
+      ],
+      "published": "2026-12-03T00:00:00.000Z",
+      "paper_url": "https://arxiv.org/abs/2612.05662"
+    },
+    {
+      "id": "2612.07983",
+      "title": "ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
+      "upvotes": 9,
+      "abstract": "Single-image amodal scene reconstruction requires complete object shapes that remain faithful to the observation and compatible with their surroundings. Independently generated shapes can exhibit geometric incompatibilities that pose and scale alignment alone cannot resolve, while monocular estimates can misrepresent the relative structure of partially occluded objects. We introduce ReGIC, a training-free framework that combines complementary priors from pretrained 3D object generation and monocular geometry estimation models. Reciprocal Geometry Guidance (RGG) uses object-relative depth to optimize the image features of a frozen scene refiner, and the refined geometry guides object regeneration in its scene context. Token Routing for Image-Layer Coupling (TRIC) reduces geometric disagreement across same-view images with different occlusion configurations. It routes corresponding tokens within a frozen encoder according to surface persistence, followed by one scalar alignment per image. Homography-based Rectification with adaptive framing aligns scene crops with the pixel-aligned generator's object-centered camera and accommodates observed geometry within its generation volume. On 80 3D-FRONT scenes, ReGIC improves geometric accuracy and achieves 97.31% source-view IoU and 84.48% stability. Across three AI-generated scenes and two captured SPIn-NeRF scenes, ReGIC also achieves the highest mean source-view IoU and physical stability among the seven methods evaluated on each set.",
+      "abstract_source": "huggingface",
+      "authors": [
+        {
+          "_id": "6b16feb68e1feba890ddd020",
+          "name": "Jaehyeok Kim",
+          "hidden": false
+        },
+        {
+          "_id": "6b16feb68e1feba890ddd021",
+          "name": "Dan Xu",
+          "hidden": false
+        }
+      ],
+      "published": "2026-12-04T00:00:00.000Z",
+      "paper_url": "https://arxiv.org/abs/2612.07983"
+    },
+    {
+      "id": "2612.07585",
+      "title": "UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes",
+      "upvotes": 7,
+      "abstract": "Recent 3D generative models mostly refine whole scenes through diffusion. Autoregressive models offer a complementary paradigm that builds Gaussian scenes step by step from what already exists. Yet the resulting scenes are neither recognizable nor complete, as they carry no semantics and rendering-driven fitting leaves occluded surfaces hollow. We introduce UniGaussianGPT, a unified autoregressive framework that recognizes content as it builds composable 3D Gaussian scenes. Because each cell holds an object fragment, naming it requires the same object-level context that decides what comes next. A per-cell readout therefore predicts categories after each feature token in the shared causal state, adding no tokens. To prevent hollow objects, complete targets and 3D attribute supervision preserve surfaces rendering rarely sees. On 3D-FRONT, UniGaussianGPT achieves state-of-the-art semantic segmentation, visual fidelity, and layout coherence, surpassing dedicated 3D and multi-view segmenters. Ablations further confirm that semantic supervision improves generated layouts.",
+      "abstract_source": "huggingface",
+      "authors": [
+        {
+          "_id": "6b164b3a6b47ddc4e3d42d47",
+          "name": "Yuchen Xie",
+          "hidden": false
+        },
+        {
+          "_id": "6b164b3a6b47ddc4e3d42d48",
+          "user": {
+            "_id": "66699aa8a33847217b5a49c7",
+            "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/noauth/u8Z-6U8U7ARXOpdBDI7Qm.png",
+            "isPro": false,
+            "fullname": "Weijie Wang",
+            "user": "lhmd",
+            "type": "user",
+            "name": "lhmd"
+          },
+          "name": "Weijie Wang",
+          "status": "claimed_verified",
+          "statusLastChangedAt": "2026-12-07T08:45:05.662Z",
+          "hidden": false
+        },
+        {
+          "_id": "6b164b3a6b47ddc4e3d42d49",
+          "name": "Zihui Gao",
+          "hidden": false
+        },
+        {
+          "_id": "6b164b3a6b47ddc4e3d42d4a",
+          "name": "Qihang Cao",
+          "hidden": false
+        },
+        {
+          "_id": "6b164b3a6b47ddc4e3d42d4b",
+          "name": "Jinghao Guo",
+          "hidden": false
+        },
+        {
+          "_id": "6b164b3a6b47ddc4e3d42d4c",
+          "user": {
+            "_id": "653862bdbe39573b3b247b44",
+            "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/653862bdbe39573b3b247b44/oMqOC4USbQlPX5HFLDXt6.jpeg",
+            "isPro": false,
+            "fullname": "Donny Chen",
+            "user": "donydchen",
+            "type": "user",
+            "name": "donydchen"
+          },
+          "name": "Donny Y. Chen",
+          "status": "claimed_verified",
+          "statusLastChangedAt": "2026-12-07T08:45:05.672Z",
+          "hidden": false
+        },
+        {
+          "_id": "6b164b3a6b47ddc4e3d42d4d",
+          "name": "Jiawang Bian",
+          "hidden": false
+        }
+      ],
+      "published": "2026-12-04T00:00:00.000Z",
+      "paper_url": "https://arxiv.org/abs/2612.07585"
+    },
+    {
+      "id": "2611.39809",
+      "title": "Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds",
+      "upvotes": 1,
+      "abstract": "Embodied intelligence has long posed a formidable challenge and has often been regarded as distinct from the intelligence exhibited by language models. Yet frontier models' growing competence as virtual agents and their emerging ability to interact with physical environments suggest a closer connection between these forms of intelligence. We introduce Embodied Virtual-to-Real Agents (EVA), a conceptual framework for a progressive transition from virtual agency to physical intelligence. Environments and embodied agents are the basic elements of EVA, and recursive self-improvement is the route by which it would be realised: an embodied agent first improves through repeated interaction in an initial environment; the environment is then made more complex and closer to reality, and the agent continues to improve within it. This cycle repeats until the agent is capable enough to enter the real world, where the same process continues. As EVA is an early-stage concept, we gather recent research across language models, agents, and robotics into possible technical solutions for each step of this pathway, examining which components and connections existing approaches establish and which remain unsolved. The survey outlines a potential pathway toward general-purpose physical intelligence and identifies open challenges in sustaining self-improvement across simulated and real environments.",
+      "abstract_source": "huggingface",
+      "authors": [
+        {
+          "_id": "6b1777608e1feba890ddd1de",
+          "name": "Chang Dong",
+          "hidden": false
+        },
+        {
+          "_id": "6b1777608e1feba890ddd1df",
+          "name": "Jiatong Xia",
+          "hidden": false
+        },
+        {
+          "_id": "6b1777608e1feba890ddd1e0",
+          "name": "Wenxuan Song",
+          "hidden": false
+        },
+        {
+          "_id": "6b1777608e1feba890ddd1e1",
+          "name": "Lishan Yang",
+          "hidden": false
+        },
+        {
+          "_id": "6b1777608e1feba890ddd1e2",
+          "name": "Jiajun Liu",
+          "hidden": false
+        },
+        {
+          "_id": "6b1777608e1feba890ddd1e3",
+          "name": "King Hang Wong",
+          "hidden": false
+        },
+        {
+          "_id": "6b1777608e1feba890ddd1e4",
+          "name": "Fuhao Li",
+          "hidden": false
+        },
+        {
+          "_id": "6b1777608e1feba890ddd1e5",
+          "name": "Yikai Qin",
+          "hidden": false
+        },
+        {
+          "_id": "6b1777608e1feba890ddd1e6",
+          "name": "Wenze Wang",
+          "hidden": false
+        },
+        {
+          "_id": "6b1777608e1feba890ddd1e7",
+          "name": "Mingjian Liang",
+          "hidden": false
+        },
+        {
+          "_id": "6b1777608e1feba890ddd1e8",
+          "name": "Junlin Hao",
+          "hidden": false
+        },
+        {
+          "_id": "6b1777608e1feba890ddd1e9",
+          "name": "Yue Chen",
+          "hidden": false
+        },
+        {
+          "_id": "6b1777608e1feba890ddd1ea",
+          "name": "Yutao Ouyang",
+          "hidden": false
+        },
+        {
+          "_id": "6b1777608e1feba890ddd1eb",
+          "name": "Wenbo Zhang",
+          "hidden": false
+        },
+        {
+          "_id": "6b1777608e1feba890ddd1ec",
+          "name": "Huazhe Xu",
+          "hidden": false
+        },
+        {
+          "_id": "6b1777608e1feba890ddd1ed",
+          "name": "Chao Yu",
+          "hidden": false
+        },
+        {
+          "_id": "6b1777608e1feba890ddd1ee",
+          "name": "Hao Dong",
+          "hidden": false
+        },
+        {
+          "_id": "6b1777608e1feba890ddd1ef",
+          "name": "Flood Sung",
+          "hidden": false
+        },
+        {
+          "_id": "6b1777608e1feba890ddd1f0",
+          "name": "Xionghui Chen",
+          "hidden": false
+        },
+        {
+          "_id": "6b1777608e1feba890ddd1f1",
+          "name": "Haoang Li",
+          "hidden": false
+        },
+        {
+          "_id": "6b1777608e1feba890ddd1f2",
+          "name": "Shiyu Huang",
+          "hidden": false
+        },
+        {
+          "_id": "6b1777608e1feba890ddd1f3",
+          "name": "Feras Dayoub",
+          "hidden": false
+        },
+        {
+          "_id": "6b1777608e1feba890ddd1f4",
+          "name": "Minh Hoai",
+          "hidden": false
+        },
+        {
+          "_id": "6b1777608e1feba890ddd1f5",
+          "name": "Lingqiao Liu",
+          "hidden": false
+        },
+        {
+          "_id": "6b1777608e1feba890ddd1f6",
+          "name": "Mengdi Xu",
+          "hidden": false
+        }
+      ],
+      "published": "2026-12-02T00:00:00.000Z",
+      "paper_url": "https://arxiv.org/abs/2611.39809"
+    },
+    {
+      "id": "2612.04831",
+      "title": "LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents",
+      "upvotes": 1,
+      "abstract": "Long-horizon enterprise AI agents must preserve evolving facts, implicit preferences, and policy revisions across extended multi-session histories. Existing agent memory pipelines often invoke LLMs and dense embeddings at write time to extract facts or rewrite summaries, adding per-turn inference costs, endpoint coupling, and provenance loss.\n  We present LongMemOS, a single-executable Rust deterministic memory operating system with a zero-LLM, zero-learned-embedding write path. Incoming turns are persisted offline in an encrypted, append-only local store split at 32 KiB UTF-8 boundaries, with server-assigned monotonic sequence numbers, SHA-256 verification, and an embedded lightweight graph index. Conflict tracking and multi-path retrieval are decoupled from writes via explicit supersedes chains and optional asynchronous consolidation.\n  Using one frozen binary (SHA-256: 6fe5dc92...), we evaluate five public benchmarks across six sets (10,957 evaluations): 95.40% on LongMemEval-S (477/500), 92.40% on LongMemEval-M (462/500), 92.86% on LoCoMo Cat 1-4 (Cat 5: 65.02%), 71.22% pass on BEAM 1M/10M subsets (641/900; mean 65.24%), 75.92% mean (80.36% pass, 65.42% >= 0.9) on PersonaMem-v2 128k (5,000 items), and 75.92% micro-avg (66.96% four-cap pooled; 64.75% paper-grouped R@10; 63.64% R@5; 91.00% CR-SH; 10.00% CR-MH) on MemoryAgentBench (2,071 items). Frozen 6fe5dc92 reports 167 ms cold start, ~75 MB typical RSS, and ~195 MB peak on BEAM-10M (USD 0 write-time model fee); separate v2.1 tests measure 40.3 ms (Linux/WSL2) and 59.3 ms (Windows) cold starts. We release the 10,957-record sanitized audit kit, offline verifier, UAMP v0.2.0 spec, and failure diagnostics.",
+      "abstract_source": "huggingface",
+      "authors": [
+        {
+          "_id": "6b122a6a7e1cedfd32db6e3d",
+          "user": {
+            "_id": "6b09b0990ae2ae0fa9c88106",
+            "avatarUrl": "/avatars/622bd5e96627ac896226a703cb1b56f8.svg",
+            "isPro": false,
+            "fullname": "Yi Wang",
+            "user": "LongmemOS",
+            "type": "user",
+            "name": "LongmemOS"
+          },
+          "name": "Yi Wang",
+          "status": "admin_assigned",
+          "statusLastChangedAt": "2026-12-07T17:09:49.252Z",
+          "hidden": false
+        }
+      ],
+      "published": "2026-12-03T00:00:00.000Z",
+      "paper_url": "https://arxiv.org/abs/2612.04831"
+    },
+    {
+      "id": "2611.37676",
+      "title": "Structuring Robotic Harnesses Through Adversarial and Collaborative Play",
+      "upvotes": 1,
+      "abstract": "Robotic harnesses let foundation models solve physical tasks through generated code policies. However, these policies still struggle to remain robust to variations in objects and their locations, camera views, or backgrounds, and to generalize across tasks. In this paper, we argue that refining a code policy only on the given task and scenes leaves failures in new scenes or tasks undetected until deployment. Inspired by how coaches rally with players to expose weaknesses and teach new skills, we introduce RALLY, a harness-agnostic framework that structures policy refinement as a two-player game. Alice is an additional agent that reads the policy of an existing harness (Bob) and proposes environment variations or related tasks on which Bob refines it. We consider two settings. To improve policy robustness, Alice acts as an adversary and proposes task-preserving variations (e.g., camera views or object positions) meant to break the current policy. To help the policy generalize across tasks, Alice acts as a collaborator and proposes related tasks (e.g., manipulating a different object), and Bob extends the same policy to solve each new task. We refine all policies on LIBERO. With Alice as an adversary, RALLY raises zero-shot success for ASPIRE (+19.9%), RHO (+15.0%), and GaP (+13.7%) on LIBERO-Pro, LIBERO-Plus, and LIBERO-MAX. With Alice as a collaborator, policies refined on one task of a suite reach 62.8% average success on the suite's other tasks, compared with 11.7% without Alice. Notably, RALLY enables Sonnet 5.5 to outperform Fable 5.2 at a third of its cost, and our simulation-refined policies succeed in 92.5% of real-robot trials on new tasks.",
+      "abstract_source": "huggingface",
+      "authors": [
+        {
+          "_id": "6b175ede8e1feba890ddd18c",
+          "name": "Hanjun Yoo",
+          "hidden": false
+        },
+        {
+          "_id": "6b175ede8e1feba890ddd18d",
+          "name": "Kelvin Li",
+          "hidden": false
+        },
+        {
+          "_id": "6b175ede8e1feba890ddd18e",
+          "name": "Kian Hosseinkhani",
+          "hidden": false
+        },
+        {
+          "_id": "6b175ede8e1feba890ddd18f",
+          "name": "Kaito Suzuki",
+          "hidden": false
+        },
+        {
+          "_id": "6b175ede8e1feba890ddd190",
+          "name": "Youngwoon Lee",
+          "hidden": false
+        },
+        {
+          "_id": "6b175ede8e1feba890ddd191",
+          "name": "Ke Li",
+          "hidden": false
+        },
+        {
+          "_id": "6b175ede8e1feba890ddd192",
+          "name": "Trevor Darrell",
+          "hidden": false
+        },
+        {
+          "_id": "6b175ede8e1feba890ddd193",
+          "name": "Roei Herzig",
+          "hidden": false
+        }
+      ],
+      "published": "2026-11-27T00:00:00.000Z",
+      "paper_url": "https://arxiv.org/abs/2611.37676"
+    },
+    {
+      "id": "2611.32548",
+      "title": "SetCon: Setup-Conditioned IMU-Language Learning from 3D Human Motion",
+      "upvotes": 0,
+      "abstract": "Aligning inertial measurement unit (IMU) signals with text enables zero-shot activity recognition across wearable devices. A worn device's signal depends on its setup, the combination of body site and mounting. Leading IMU-language models make their encoders invariant to the mounting, which also discards the device's orientation relative to the body, such as the direction of gravity that separates sitting, standing and lying. We introduce SetCon, which replaces full invariance with selective invariance. It estimates each device's mounting on its known body site from a few unlabeled windows and conditions its encoder on this estimate. Because the mounting stays nearly fixed while the device is worn, the moving body serves as a calibration target. Both calibration and representation learning are supervised by 3D human motion, since one movement can be simulated under many known sensor setups. At test time, a class is represented by its name or by an anchor, which averages the text embeddings of the name and of activity descriptions and needs no labeled window. A language model built on the frozen encoder also answers how and in what order a movement is performed. Trained only on IMU simulated from the same Nymeria motion capture as AnyMo, SetCon reaches 56.6% mean zero-shot accuracy on 13 real datasets with class names and 65.3% with anchors, against 41.8% and 46.7% for AnyMo.",
+      "abstract_source": "huggingface",
+      "authors": [
+        {
+          "_id": "6b06b560ea91637d11fcef54",
+          "user": {
+            "_id": "65590d8f8edb59513378d60f",
+            "avatarUrl": "/avatars/a72974adbeb8a0c84d9e264436723992.svg",
+            "isPro": false,
+            "fullname": "Lennart Schiweck",
+            "user": "lschiweck",
+            "type": "user",
+            "name": "lschiweck"
+          },
+          "name": "Lennart Schiweck",
+          "status": "claimed_verified",
+          "statusLastChangedAt": "2026-11-27T00:45:04.279Z",
+          "hidden": false
+        },
+        {
+          "_id": "6b06b560ea91637d11fcef55",
+          "name": "Alaa Saleh",
+          "hidden": false
+        },
+        {
+          "_id": "6b06b560ea91637d11fcef56",
+          "name": "Cristóbal Curio",
+          "hidden": false
+        }
+      ],
+      "published": "2026-11-24T00:00:00.000Z",
+      "paper_url": "https://arxiv.org/abs/2611.32548"
+    }
+  ],
+  "hf_rendered_content": "<details open>\n<summary><b>🤗 Hugging Face 今日论文</b></summary>\n<h3>1. Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming（Vidu S3：实时交互、编辑与代码驱动的游戏）</h3>\n<p><b>社区热度：</b> 👍 79 Upvotes</p>\n<p><b>论文链接：</b> <a href=\"https://arxiv.org/abs/2612.05429\">arXiv 原文</a></p>\n<p><b>摘要来源：</b> <a href=\"https://huggingface.co/papers/2612.05429\">Hugging Face</a></p>\n<details><summary>查看原始摘要</summary><p>We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer GPUs. Vidu S3-Avatar generates character videos from speech, text instructions, and visual references. Users can ask characters to move, handle objects, or change clothes and backgrounds during a stream. Vidu S3-Editing edits incoming video streams, covering clothing changes, style transfer, background replacement, subject replacement, local editing, and visual effects. Vidu S3-Game turns game descriptions into playable worlds: agents write and update the game code, while a streaming video model renders low-fidelity RGB gameplay in a chosen visual style. All three models support synchronized left- and right-eye views for spatial interaction. Starting December 7, 2026, the model weights will be available on Hugging Face (https://huggingface.co/GensPI/Vidu-S3) and the code on GitHub (https://github.com/shengshu-ai/Vidu-S3).</p></details>\n<p><b>中文摘要翻译（AI 翻译）：</b></p><p>我们提出了Vidu S3，这是一组用于角色交互、视频编辑和代码驱动游戏的模型系列。每个模型都使用大型混合专家（mixture-of-experts）主干网络，并在消费级GPU上实时输出1080p视频。Vidu S3-Avatar根据语音、文本指令和视觉参考生成角色视频。用户可以在流媒体播放期间要求角色移动、处理物体或更换服装和背景。Vidu S3-Editing编辑传入的视频流，涵盖换装、风格迁移、背景替换、主体替换、局部编辑和视觉特效。Vidu S3-Game将游戏描述转化为可玩世界：智能体编写并更新游戏代码，同时流媒体视频模型以选定的视觉风格渲染低保真度RGB游戏画面。所有三个模型均支持同步的左右眼视图以实现空间交互。自2026年12月7日起，模型权重将在Hugging Face（https://huggingface.co/GensPI/Vidu-S3）上提供，代码将在GitHub（https://github.com/shengshu-ai/Vidu-S3）上提供。</p>\n<p><b>基于摘要的解读（AI 生成，未读取全文）：</b></p>\n<p><b>研究任务：</b>开发用于角色交互、视频编辑和代码驱动游戏的实时视频生成模型系列。</p>\n<p><b>核心亮点：</b>1. 采用大型混合专家主干网络，在消费级GPU上实时输出1080p视频。2. 包含三个子模型：Vidu S3-Avatar（支持语音、文本、视觉参考的角色视频生成及流媒体交互）、Vidu S3-Editing（支持多种视频流编辑任务）和Vidu S3-Game（将游戏描述转化为可玩世界，智能体写代码，视频模型渲染画面）。3. 支持同步左右眼视图以实现空间交互。</p>\n<p><b>分析与局限：</b>基于摘要的分析：摘要详细描述了Vidu S3模型系列的功能和架构特点。局限性方面：关于模型在生成质量、物理一致性或长视频生成等方面的具体局限，摘要未提供。</p>\n<p><b>领域归类：</b>计算机视觉与视频生成</p>\n<hr>\n\n<h3>2. Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots（具身智能的层级：迈向自我进化机器人的愿景与路线图）</h3>\n<p><b>社区热度：</b> 👍 25 Upvotes</p>\n<p><b>论文链接：</b> <a href=\"https://arxiv.org/abs/2612.05701\">arXiv 原文</a></p>\n<p><b>摘要来源：</b> <a href=\"https://huggingface.co/papers/2612.05701\">Hugging Face</a></p>\n<details><summary>查看原始摘要</summary><p>We introduce Levels of Embodied Intelligence (LoEI), a six-level framework that describes how deployed embodied systems acquire and retain capabilities. The levels range from programmed control to improvement of the learning process itself, with task breadth reported alongside learning autonomy. Operating experience can change policies, executable skills, or persistent memory. A retained skill can improve later behavior even when the underlying model weights stay fixed. Our evaluation protocol measures gains on tasks held out from practice across operating periods, using a matched control with the updated weights, skills, or memory held fixed to estimate the effect of the update. A reporting template traces each retained update to its source and records the human effort involved in practice, resets, and approval. We audited public evidence for 24 selected systems. The reports document different parts of the learning cycle, from months of experience collection to skill gains within individual sessions. No system in the sample had public evidence that met the full criteria for sustained autonomous improvement, mainly because physical runs were short or lacked matched controls. The roadmap proposes experiments to compare learning in service with further offline training, test retention of earlier skills through self-initiated learning cycles, and assess revised learning procedures on fresh learners facing unfamiliar tasks. The comparisons account for computation, robot time, and human assistance.</p></details>\n<p><b>中文摘要翻译（AI 翻译）：</b></p><p>我们引入了具身智能层级（LoEI），这是一个六级框架，用于描述已部署的具身系统如何获取和保留能力。这些层级从程序化控制一直到学习过程本身的改进，并在报告学习自主性的同时报告任务广度。操作经验可以改变策略、可执行技能或持久记忆。即使底层模型权重保持不变，保留的技能也能改善后续行为。我们的评估协议测量了在操作期间保留未参与练习的任务上的收益，使用匹配的对照组（将更新的权重、技能或记忆保持固定）来估计更新的效果。报告模板将每次保留的更新追溯到其来源，并记录在练习、重置和审批中涉及的人类努力。我们对24个选定系统的公开证据进行了审计。这些报告记录了学习周期的不同部分，从数月的经验收集到单个会话内的技能提升。样本中没有系统的公开证据满足持续自主改进的全部标准，主要是因为物理运行时间短或缺乏匹配的对照组。该路线图提出了相关实验，以比较服务中的学习与进一步的离线训练，通过自我发起的学习循环测试对早期技能的保留，并评估修改后的学习程序在面对不熟悉任务的新学习者上的表现。这些比较考虑了计算量、机器人时间和人类协助。</p>\n<p><b>基于摘要的解读（AI 生成，未读取全文）：</b></p>\n<p><b>研究任务：</b>提出一个描述具身系统获取和保留能力的六级框架（LoEI），并制定评估协议、报告模板及迈向自我进化机器人的研究路线图。</p>\n<p><b>核心亮点：</b>1. 提出具身智能层级（LoEI）六级框架，涵盖从程序化控制到学习过程自我改进的层级。2. 设计了评估协议和报告模板，通过匹配对照组量化操作经验带来的收益，并追溯更新来源及人类参与度。3. 对24个现有系统进行了公开证据审计，发现尚无系统满足持续自主改进的全部标准。4. 提出了比较服务中学习与离线训练、测试技能保留等未来实验路线图。</p>\n<p><b>分析与局限：</b>基于摘要的分析：摘要提出了LoEI框架、评估协议和路线图，并审计了24个系统，指出当前系统因物理运行时间短或缺乏匹配对照组而未满足持续自主改进标准。局限性方面：关于其他技术或理论层面的局限，摘要未提供。</p>\n<p><b>领域归类：</b>机器人与具身智能</p>\n<hr>\n\n<h3>3. CoReSplat: Coverage-Aware Scaffold Refinement for Feed-Forward 3D Gaussian Splatting（CoReSplat：用于前馈3D高斯溅射的覆盖感知支架细化）</h3>\n<p><b>社区热度：</b> 👍 10 Upvotes</p>\n<p><b>论文链接：</b> <a href=\"https://arxiv.org/abs/2612.05662\">arXiv 原文</a></p>\n<p><b>摘要来源：</b> <a href=\"https://huggingface.co/papers/2612.05662\">Hugging Face</a></p>\n<details><summary>查看原始摘要</summary><p>Query-based feed-forward 3D Gaussian reconstruction enables flexible primitive placement with a fixed query budget. Its effectiveness depends on allocating these queries to cover image observations and aggregating multi-view evidence through appropriate geometric relationships. We present CoReSplat, a Coverage-Aware Scaffold Refinement framework with two complementary designs. Angular Coverage Sampling (ACS) constructs a depth-derived scaffold by prioritizing large angular gaps across input views, promoting more even image-space coverage. Scene-Ray Geometric Attention (SRGA) uses Scene-Ray RoPE to encode relative scene layout through global positions in self-attention and query-image correspondence through camera-local directions in cross-attention, complemented by an angular bias. Queries refine Gaussian positions through 3D offsets scaled by local scaffold spacing, and the predicted centers update spatial references for appearance retrieval. This couples geometric refinement with evidence aggregation while maintaining a fixed primitive budget. On DL3DV-Benchmark, CoReSplat achieves the lowest LPIPS among evaluated methods in both pose-conditioned and pose-free settings with 2, 4, and 12 input views. In the pose-conditioned setting, it leads all three metrics at every input-view count and improves PSNR by 1.19-1.72 dB over the strongest baseline. Project page: https://zhroyn.github.io/coresplat_page</p></details>\n<p><b>中文摘要翻译（AI 翻译）：</b></p><p>基于查询的前馈3D高斯重建能够以固定的查询预算实现灵活的原语放置。其有效性取决于分配这些查询以覆盖图像观测，并通过适当的几何关系聚合多视图证据。我们提出了CoReSplat，一个具有两种互补设计的覆盖感知支架细化框架。角度覆盖采样（ACS）通过优先考虑输入视图之间的大角度间隙来构建深度导出的支架，从而促进更均匀的图像空间覆盖。场景射线几何注意力（SRGA）使用场景射线RoPE，通过自注意力中的全局位置编码相对场景布局，并通过交叉注意力中的相机局部方向编码查询-图像对应关系，并辅以角度偏置。查询通过由局部支架间距缩放的3D偏移来细化高斯位置，预测的中心更新外观检索的空间参考。这在保持固定原语预算的同时，将几何细化与证据聚合结合起来。在DL3DV-Benchmark上，在具有2、4和12个输入视图的位姿条件和无位姿设置中，CoReSplat在评估方法中实现了最低的LPIPS。在位姿条件设置中，它在每个输入视图数量上均领先所有三个指标，并且与最强基线相比，PSNR提高了1.19-1.72 dB。项目主页：https://zhroyn.github.io/coresplat_page</p>\n<p><b>基于摘要的解读（AI 生成，未读取全文）：</b></p>\n<p><b>研究任务：</b>提出一种覆盖感知支架细化框架（CoReSplat），以优化基于查询的前馈3D高斯重建中的原语放置和多视图证据聚合。</p>\n<p><b>核心亮点：</b>1. 提出角度覆盖采样（ACS），通过优先考虑大角度间隙构建深度支架，实现更均匀的图像空间覆盖。2. 提出场景射线几何注意力（SRGA），结合场景射线RoPE、全局位置和相机局部方向编码几何与对应关系。3. 在固定原语预算下，将几何细化与证据聚合结合。4. 在DL3DV-Benchmark上，在2、4、12视图的位姿条件和无位姿设置下均取得最低LPIPS；在位姿条件下所有指标领先，PSNR较最强基线提升1.19-1.72 dB。</p>\n<p><b>分析与局限：</b>基于摘要的分析：摘要详细描述了CoReSplat的两种核心设计，并在DL3DV-Benchmark上进行了定量评估，证明了其在LPIPS和PSNR等指标上的优越性。局限性方面：关于计算复杂度、内存消耗或对极端视角鲁棒性的具体局限，摘要未提供。</p>\n<p><b>领域归类：</b>计算机视觉与三维重建</p>\n<hr>\n\n<h3>4. ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction（ReGIC：用于物理稳定的单图像非模态场景重建的互惠几何引导与图像层耦合）</h3>\n<p><b>社区热度：</b> 👍 9 Upvotes</p>\n<p><b>论文链接：</b> <a href=\"https://arxiv.org/abs/2612.07983\">arXiv 原文</a></p>\n<p><b>摘要来源：</b> <a href=\"https://huggingface.co/papers/2612.07983\">Hugging Face</a></p>\n<details><summary>查看原始摘要</summary><p>Single-image amodal scene reconstruction requires complete object shapes that remain faithful to the observation and compatible with their surroundings. Independently generated shapes can exhibit geometric incompatibilities that pose and scale alignment alone cannot resolve, while monocular estimates can misrepresent the relative structure of partially occluded objects. We introduce ReGIC, a training-free framework that combines complementary priors from pretrained 3D object generation and monocular geometry estimation models. Reciprocal Geometry Guidance (RGG) uses object-relative depth to optimize the image features of a frozen scene refiner, and the refined geometry guides object regeneration in its scene context. Token Routing for Image-Layer Coupling (TRIC) reduces geometric disagreement across same-view images with different occlusion configurations. It routes corresponding tokens within a frozen encoder according to surface persistence, followed by one scalar alignment per image. Homography-based Rectification with adaptive framing aligns scene crops with the pixel-aligned generator&#x27;s object-centered camera and accommodates observed geometry within its generation volume. On 80 3D-FRONT scenes, ReGIC improves geometric accuracy and achieves 97.31% source-view IoU and 84.48% stability. Across three AI-generated scenes and two captured SPIn-NeRF scenes, ReGIC also achieves the highest mean source-view IoU and physical stability among the seven methods evaluated on each set.</p></details>\n<p><b>中文摘要翻译（AI 翻译）：</b></p><p>单图像非模态场景重建需要完整的物体形状，这些形状既要忠实于观测，又要与其周围环境兼容。独立生成的形状可能会表现出几何不兼容性，而仅靠位姿和尺度对齐无法解决这一问题，同时单目估计可能会错误表示部分遮挡物体的相对结构。我们引入了ReGIC，这是一个免训练框架，结合了来自预训练3D物体生成和单目几何估计模型的互补先验。互惠几何引导（RGG）利用物体相对深度来优化冻结场景细化器的图像特征，细化后的几何结构在其场景上下文中引导物体再生。用于图像层耦合的标记路由（TRIC）减少了具有不同遮挡配置的同一视图图像之间的几何分歧。它根据表面持久性在冻结编码器内路由对应的标记，随后对每张图像进行一次标量对齐。基于单应性的自适应取景校正将场景裁剪与像素对齐生成器的以物体为中心的相机对齐，并在其生成体积内容纳观测到的几何结构。在80个3D-FRONT场景上，ReGIC提高了几何精度，并达到了97.31%的源视图IoU和84.48%的稳定性。在三个AI生成的场景和两个捕获的SPIn-NeRF场景中，ReGIC在每组评估的七种方法中也实现了最高的平均源视图IoU和物理稳定性。</p>\n<p><b>基于摘要的解读（AI 生成，未读取全文）：</b></p>\n<p><b>研究任务：</b>提出一种免训练框架（ReGIC），用于解决单图像非模态场景重建中独立生成形状的几何不兼容性和单目估计的结构误判问题，以实现物理稳定的场景重建。</p>\n<p><b>核心亮点：</b>1. 提出免训练框架ReGIC，结合预训练3D物体生成和单目几何估计的互补先验。2. 设计互惠几何引导（RGG），利用物体相对深度优化场景特征并引导物体再生。3. 提出图像层耦合的标记路由（TRIC），通过表面持久性路由标记以减少不同遮挡配置下的几何分歧。4. 在80个3D-FRONT场景上达到97.31%源视图IoU和84.48%稳定性；在AI生成和SPIn-NeRF捕获场景中，在七种评估方法中取得最高的平均源视图IoU和物理稳定性。</p>\n<p><b>分析与局限：</b>基于摘要的分析：摘要详细描述了ReGIC的三个核心组件，并在多个数据集上进行了定量评估，证明了其在几何精度和物理稳定性上的优势。局限性方面：关于在处理极度复杂遮挡或大规模场景时的具体局限，摘要未提供。</p>\n<p><b>领域归类：</b>计算机视觉与三维重建</p>\n<hr>\n\n<h3>5. UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes（UniGaussianGPT：可组合3D高斯场景的统一自回归理解与生成）</h3>\n<p><b>社区热度：</b> 👍 7 Upvotes</p>\n<p><b>论文链接：</b> <a href=\"https://arxiv.org/abs/2612.07585\">arXiv 原文</a></p>\n<p><b>摘要来源：</b> <a href=\"https://huggingface.co/papers/2612.07585\">Hugging Face</a></p>\n<details><summary>查看原始摘要</summary><p>Recent 3D generative models mostly refine whole scenes through diffusion. Autoregressive models offer a complementary paradigm that builds Gaussian scenes step by step from what already exists. Yet the resulting scenes are neither recognizable nor complete, as they carry no semantics and rendering-driven fitting leaves occluded surfaces hollow. We introduce UniGaussianGPT, a unified autoregressive framework that recognizes content as it builds composable 3D Gaussian scenes. Because each cell holds an object fragment, naming it requires the same object-level context that decides what comes next. A per-cell readout therefore predicts categories after each feature token in the shared causal state, adding no tokens. To prevent hollow objects, complete targets and 3D attribute supervision preserve surfaces rendering rarely sees. On 3D-FRONT, UniGaussianGPT achieves state-of-the-art semantic segmentation, visual fidelity, and layout coherence, surpassing dedicated 3D and multi-view segmenters. Ablations further confirm that semantic supervision improves generated layouts.</p></details>\n<p><b>中文摘要翻译（AI 翻译）：</b></p><p>最近的3D生成模型大多通过扩散来细化整个场景。自回归模型提供了一种互补的范式，即从已存在的内容逐步构建高斯场景。然而，生成的场景既不可识别也不完整，因为它们不携带语义，且渲染驱动的拟合会使遮挡表面变得空洞。我们引入了UniGaussianGPT，这是一个统一的自回归框架，在构建可组合的3D高斯场景的同时识别内容。因为每个单元包含一个物体片段，命名它需要与决定下一步内容相同的物体级上下文。因此，每个单元的读出在共享因果状态中的每个特征标记之后预测类别，不增加任何标记。为了防止物体空洞，完整目标和3D属性监督保留了渲染很少看到的表面。在3D-FRONT上，UniGaussianGPT实现了最先进的语义分割、视觉保真度和布局连贯性，超越了专用的3D和多视图分割器。消融实验进一步证实，语义监督改善了生成的布局。</p>\n<p><b>基于摘要的解读（AI 生成，未读取全文）：</b></p>\n<p><b>研究任务：</b>提出一种统一的自回归框架（UniGaussianGPT），在逐步构建可组合3D高斯场景的同时进行内容识别，以解决现有自回归模型缺乏语义和遮挡表面空洞的问题。</p>\n<p><b>核心亮点：</b>1. 提出统一的自回归框架UniGaussianGPT，在构建3D高斯场景时同步进行内容识别。2. 利用每个单元的读出在共享因果状态中预测类别，无需增加额外标记。3. 引入完整目标和3D属性监督，防止渲染驱动的拟合导致遮挡表面空洞。4. 在3D-FRONT数据集上，在语义分割、视觉保真度和布局连贯性上达到最先进水平，超越专用分割器；消融实验证实语义监督能改善布局。</p>\n<p><b>分析与局限：</b>基于摘要的分析：摘要提出了UniGaussianGPT框架，通过单元级读出和3D属性监督解决了自回归3D生成中缺乏语义和表面空洞的问题，并在3D-FRONT上取得最先进水平结果。局限性方面：关于具体的定量指标数值、推理效率或处理极大规模场景的局限，摘要未提供。</p>\n<p><b>领域归类：</b>计算机视觉与三维生成</p>\n<hr>\n\n<h3>6. Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds（自我改进的具身智能体：从虚拟世界到现实世界的跨越）</h3>\n<p><b>社区热度：</b> 👍 1 Upvotes</p>\n<p><b>论文链接：</b> <a href=\"https://arxiv.org/abs/2611.39809\">arXiv 原文</a></p>\n<p><b>摘要来源：</b> <a href=\"https://huggingface.co/papers/2611.39809\">Hugging Face</a></p>\n<details><summary>查看原始摘要</summary><p>Embodied intelligence has long posed a formidable challenge and has often been regarded as distinct from the intelligence exhibited by language models. Yet frontier models&#x27; growing competence as virtual agents and their emerging ability to interact with physical environments suggest a closer connection between these forms of intelligence. We introduce Embodied Virtual-to-Real Agents (EVA), a conceptual framework for a progressive transition from virtual agency to physical intelligence. Environments and embodied agents are the basic elements of EVA, and recursive self-improvement is the route by which it would be realised: an embodied agent first improves through repeated interaction in an initial environment; the environment is then made more complex and closer to reality, and the agent continues to improve within it. This cycle repeats until the agent is capable enough to enter the real world, where the same process continues. As EVA is an early-stage concept, we gather recent research across language models, agents, and robotics into possible technical solutions for each step of this pathway, examining which components and connections existing approaches establish and which remain unsolved. The survey outlines a potential pathway toward general-purpose physical intelligence and identifies open challenges in sustaining self-improvement across simulated and real environments.</p></details>\n<p><b>中文摘要翻译（AI 翻译）：</b></p><p>具身智能长期以来一直是一个艰巨的挑战，并且通常被认为与语言模型展现出的智能截然不同。然而，前沿模型作为虚拟智能体日益增长的能力及其与物理环境交互的新兴能力表明，这些形式的智能之间存在着更紧密的联系。我们引入了具身虚拟到现实智能体（EVA），这是一个从虚拟智能体到物理智能体渐进过渡的概念框架。环境和具身智能体是EVA的基本要素，递归自我改进是实现它的路径：具身智能体首先通过在初始环境中的反复交互进行改进；然后环境变得更加复杂并更接近现实，智能体在其中继续改进。这个循环不断重复，直到智能体具备足够的能力进入现实世界，并在现实世界中继续同样的过程。由于EVA是一个早期阶段的概念，我们收集了语言模型、智能体和机器人领域的最新研究，作为该路径每一步的可能技术解决方案，研究了现有方法建立了哪些组件和连接，以及哪些仍未解决。该综述概述了通向通用物理智能的潜在路径，并指出了在模拟和现实环境中维持自我改进的开放性挑战。</p>\n<p><b>基于摘要的解读（AI 生成，未读取全文）：</b></p>\n<p><b>研究任务：</b>提出从虚拟智能体到物理智能体渐进过渡的概念框架（EVA），并综述实现该路径的潜在技术解决方案及未解决的挑战。</p>\n<p><b>核心亮点：</b>提出了具身虚拟到现实智能体（EVA）概念框架，通过环境和智能体在逐渐复杂化的环境中进行递归自我改进，最终过渡到现实世界；综述了语言模型、智能体和机器人领域的最新研究以探索技术解决方案。</p>\n<p><b>分析与局限：</b>摘要表明EVA是一个早期阶段的概念框架，主要通过综述现有研究来探讨技术路径。局限性在于该框架目前仍处于概念阶段，摘要未提供具体的实验结果、数字、数据集或技术细节，仅指出了在模拟和现实环境中维持自我改进的开放性挑战。</p>\n<p><b>领域归类：</b>具身智能与机器人学 / 人工智能综述</p>\n<hr>\n\n<h3>7. LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents（LongMemOS：面向企业AI智能体的零LLM写入确定性长期记忆系统）</h3>\n<p><b>社区热度：</b> 👍 1 Upvotes</p>\n<p><b>论文链接：</b> <a href=\"https://arxiv.org/abs/2612.04831\">arXiv 原文</a></p>\n<p><b>摘要来源：</b> <a href=\"https://huggingface.co/papers/2612.04831\">Hugging Face</a></p>\n<details><summary>查看原始摘要</summary><p>Long-horizon enterprise AI agents must preserve evolving facts, implicit preferences, and policy revisions across extended multi-session histories. Existing agent memory pipelines often invoke LLMs and dense embeddings at write time to extract facts or rewrite summaries, adding per-turn inference costs, endpoint coupling, and provenance loss.<br>  We present LongMemOS, a single-executable Rust deterministic memory operating system with a zero-LLM, zero-learned-embedding write path. Incoming turns are persisted offline in an encrypted, append-only local store split at 32 KiB UTF-8 boundaries, with server-assigned monotonic sequence numbers, SHA-256 verification, and an embedded lightweight graph index. Conflict tracking and multi-path retrieval are decoupled from writes via explicit supersedes chains and optional asynchronous consolidation.<br>  Using one frozen binary (SHA-256: 6fe5dc92...), we evaluate five public benchmarks across six sets (10,957 evaluations): 95.40% on LongMemEval-S (477/500), 92.40% on LongMemEval-M (462/500), 92.86% on LoCoMo Cat 1-4 (Cat 5: 65.02%), 71.22% pass on BEAM 1M/10M subsets (641/900; mean 65.24%), 75.92% mean (80.36% pass, 65.42% &gt;= 0.9) on PersonaMem-v2 128k (5,000 items), and 75.92% micro-avg (66.96% four-cap pooled; 64.75% paper-grouped R@10; 63.64% R@5; 91.00% CR-SH; 10.00% CR-MH) on MemoryAgentBench (2,071 items). Frozen 6fe5dc92 reports 167 ms cold start, ~75 MB typical RSS, and ~195 MB peak on BEAM-10M (USD 0 write-time model fee); separate v2.1 tests measure 40.3 ms (Linux/WSL2) and 59.3 ms (Windows) cold starts. We release the 10,957-record sanitized audit kit, offline verifier, UAMP v0.2.0 spec, and failure diagnostics.</p></details>\n<p><b>中文摘要翻译（AI 翻译）：</b></p><p>长周期企业AI智能体必须在扩展的多会话历史记录中保留不断演变的事实、隐式偏好和策略修订。现有的智能体记忆管道通常在写入时调用大语言模型（LLM）和密集嵌入来提取事实或重写摘要，从而增加了每轮推理成本、端点耦合和来源丢失。我们提出了LongMemOS，一个单一可执行的Rust确定性记忆操作系统，具有零LLM、零学习嵌入的写入路径。传入的对话在离线状态下持久化到一个加密的、仅追加的本地存储中，该存储在32 KiB UTF-8边界处分割，具有服务器分配的单调解号、SHA-256验证和嵌入式轻量级图索引。冲突跟踪和多路径检索通过显式的替代链和可选的异步合并与写入解耦。使用一个冻结的二进制文件（SHA-256: 6fe5dc92...），我们在六个集合（10,957次评估）上评估了五个公共基准：LongMemEval-S上为95.40%（477/500），LongMemEval-M上为92.40%（462/500），LoCoMo Cat 1-4上为92.86%（Cat 5: 65.02%），BEAM 1M/10M子集上通过率为71.22%（641/900；平均65.24%），PersonaMem-v2 128k（5,000项）上平均为75.92%（通过率80.36%，&gt;=0.9为65.42%），以及MemoryAgentBench（2,071项）上微平均为75.92%（66.96%四帽池化；64.75%论文分组R@10；63.64% R@5；91.00% CR-SH；10.00% CR-MH）。冻结的6fe5dc92报告在BEAM-10M上冷启动时间为167毫秒，典型RSS约为75 MB，峰值约为195 MB（写入时模型费用为0美元）；单独的v2.1测试测量冷启动时间为40.3毫秒（Linux/WSL2）和59.3毫秒（Windows）。我们发布了10,957条记录的清理审计工具包、离线验证器、UAMP v0.2.0规范和故障诊断。</p>\n<p><b>基于摘要的解读（AI 生成，未读取全文）：</b></p>\n<p><b>研究任务：</b>开发一个用于企业AI智能体的确定性长期记忆操作系统（LongMemOS），实现零LLM和零学习嵌入的写入路径，以保留多会话历史中的事实、偏好和策略修订。</p>\n<p><b>核心亮点：</b>提出了单一可执行的Rust确定性记忆操作系统LongMemOS，实现零LLM和零学习嵌入写入；在五个公共基准的六个集合（10,957次评估）中取得高准确率（如LongMemEval-S 95.40%）；具有极低的资源消耗（冷启动167ms，典型RSS约75MB）和零写入时模型费用。</p>\n<p><b>分析与局限：</b>摘要提供了详尽的实验结果和系统性能指标，证明了LongMemOS在多个基准测试中的高效性和低资源消耗。局限性方面，摘要未明确提及系统的具体局限性或失败案例，仅提到发布了故障诊断工具，未提供关于复杂企业场景下长期运行稳定性的具体评估数据。</p>\n<p><b>领域归类：</b>人工智能系统 / 大语言模型应用</p>\n<hr>\n\n<h3>8. Structuring Robotic Harnesses Through Adversarial and Collaborative Play（通过对抗与合作博弈构建机器人控制框架）</h3>\n<p><b>社区热度：</b> 👍 1 Upvotes</p>\n<p><b>论文链接：</b> <a href=\"https://arxiv.org/abs/2611.37676\">arXiv 原文</a></p>\n<p><b>摘要来源：</b> <a href=\"https://huggingface.co/papers/2611.37676\">Hugging Face</a></p>\n<details><summary>查看原始摘要</summary><p>Robotic harnesses let foundation models solve physical tasks through generated code policies. However, these policies still struggle to remain robust to variations in objects and their locations, camera views, or backgrounds, and to generalize across tasks. In this paper, we argue that refining a code policy only on the given task and scenes leaves failures in new scenes or tasks undetected until deployment. Inspired by how coaches rally with players to expose weaknesses and teach new skills, we introduce RALLY, a harness-agnostic framework that structures policy refinement as a two-player game. Alice is an additional agent that reads the policy of an existing harness (Bob) and proposes environment variations or related tasks on which Bob refines it. We consider two settings. To improve policy robustness, Alice acts as an adversary and proposes task-preserving variations (e.g., camera views or object positions) meant to break the current policy. To help the policy generalize across tasks, Alice acts as a collaborator and proposes related tasks (e.g., manipulating a different object), and Bob extends the same policy to solve each new task. We refine all policies on LIBERO. With Alice as an adversary, RALLY raises zero-shot success for ASPIRE (+19.9%), RHO (+15.0%), and GaP (+13.7%) on LIBERO-Pro, LIBERO-Plus, and LIBERO-MAX. With Alice as a collaborator, policies refined on one task of a suite reach 62.8% average success on the suite&#x27;s other tasks, compared with 11.7% without Alice. Notably, RALLY enables Sonnet 5.5 to outperform Fable 5.2 at a third of its cost, and our simulation-refined policies succeed in 92.5% of real-robot trials on new tasks.</p></details>\n<p><b>中文摘要翻译（AI 翻译）：</b></p><p>机器人控制框架（harnesses）让基础模型通过生成的代码策略来解决物理任务。然而，这些策略仍然难以保持对物体及其位置、相机视角或背景变化的鲁棒性，也难以跨任务泛化。在本文中，我们认为仅在给定的任务和场景上优化代码策略，会导致在新场景或任务中的失败直到部署时才会被发现。受教练与球员对练以暴露弱点并教授新技能的启发，我们引入了RALLY，一个与控制框架无关的框架，它将策略优化构建为一个双人博弈。Alice是一个额外的智能体，它读取现有控制框架（Bob）的策略，并提出环境变化或相关任务，让Bob在此基础上进行优化。我们考虑两种设置。为了提高策略的鲁棒性，Alice作为对手，提出旨在打破当前策略的保留任务的变化（例如相机视角或物体位置）。为了帮助策略跨任务泛化，Alice作为合作者，提出相关任务（例如操作不同的物体），Bob扩展相同的策略来解决每个新任务。我们在LIBERO上优化所有策略。当Alice作为对手时，RALLY在LIBERO-Pro、LIBERO-Plus和LIBERO-MAX上提高了ASPIRE（+19.9%）、RHO（+15.0%）和GaP（+13.7%）的零样本成功率。当Alice作为合作者时，在一个任务套件的一个任务上优化的策略在该套件的其他任务上达到了62.8%的平均成功率，而没有Alice时仅为11.7%。值得注意的是，RALLY使Sonnet 5.5能够以三分之一的成本超越Fable 5.2，并且我们在模拟中优化的策略在新任务的真实机器人试验中成功率达到92.5%。</p>\n<p><b>基于摘要的解读（AI 生成，未读取全文）：</b></p>\n<p><b>研究任务：</b>提出RALLY框架，通过将策略优化构建为双人博弈（对抗与合作），提高机器人基础模型生成的代码策略在物理任务中的鲁棒性和跨任务泛化能力。</p>\n<p><b>核心亮点：</b>提出与框架无关的双人博弈策略优化框架RALLY；在LIBERO基准上，对抗设置下显著提升了ASPIRE、RHO和GaP的零样本成功率；合作设置下跨任务平均成功率从11.7%提升至62.8%；模拟优化的策略在真实机器人新任务试验中成功率达92.5%；使Sonnet 5.5以三分之一成本超越Fable 5.2。</p>\n<p><b>分析与局限：</b>摘要提供了在LIBERO基准和真实机器人试验中的详细实验结果，证明了RALLY在提升鲁棒性和泛化能力方面的有效性，并展示了成本优势。局限性方面，摘要未提供关于该方法在更复杂或未见过的物理环境中的表现，也未提及博弈过程中可能出现的策略崩溃或Alice生成无效变化等潜在失败情况。</p>\n<p><b>领域归类：</b>机器人学 / 具身智能</p>\n<hr>\n\n<h3>9. SetCon: Setup-Conditioned IMU-Language Learning from 3D Human Motion（SetCon：基于3D人体运动的设置条件惯性测量单元-语言学习）</h3>\n<p><b>社区热度：</b> 👍 0 Upvotes</p>\n<p><b>论文链接：</b> <a href=\"https://arxiv.org/abs/2611.32548\">arXiv 原文</a></p>\n<p><b>摘要来源：</b> <a href=\"https://huggingface.co/papers/2611.32548\">Hugging Face</a></p>\n<details><summary>查看原始摘要</summary><p>Aligning inertial measurement unit (IMU) signals with text enables zero-shot activity recognition across wearable devices. A worn device&#x27;s signal depends on its setup, the combination of body site and mounting. Leading IMU-language models make their encoders invariant to the mounting, which also discards the device&#x27;s orientation relative to the body, such as the direction of gravity that separates sitting, standing and lying. We introduce SetCon, which replaces full invariance with selective invariance. It estimates each device&#x27;s mounting on its known body site from a few unlabeled windows and conditions its encoder on this estimate. Because the mounting stays nearly fixed while the device is worn, the moving body serves as a calibration target. Both calibration and representation learning are supervised by 3D human motion, since one movement can be simulated under many known sensor setups. At test time, a class is represented by its name or by an anchor, which averages the text embeddings of the name and of activity descriptions and needs no labeled window. A language model built on the frozen encoder also answers how and in what order a movement is performed. Trained only on IMU simulated from the same Nymeria motion capture as AnyMo, SetCon reaches 56.6% mean zero-shot accuracy on 13 real datasets with class names and 65.3% with anchors, against 41.8% and 46.7% for AnyMo.</p></details>\n<p><b>中文摘要翻译（AI 翻译）：</b></p><p>将惯性测量单元（IMU）信号与文本对齐可以实现跨可穿戴设备的零样本活动识别。佩戴设备的信号取决于其设置，即身体部位和佩戴方式的组合。领先的IMU-语言模型使其编码器对佩戴方式保持不变，这也丢弃了设备相对于身体的方向，例如区分坐、站和躺的重力方向。我们引入了SetCon，用选择性不变性取代完全不变性。它从几个未标记的窗口估计每个设备在其已知身体部位上的佩戴方式，并以此估计为条件调整其编码器。因为在佩戴设备时佩戴方式几乎保持固定，移动的身体就作为校准目标。校准和表示学习都由3D人体运动监督，因为一个运动可以在许多已知的传感器设置下进行模拟。在测试时，一个类别由其名称或锚点表示，锚点是名称和活动描述的文本嵌入的平均值，不需要标记的窗口。构建在冻结编码器上的语言模型还能回答动作是如何执行以及以什么顺序执行的。仅在从与AnyMo相同的Nymeria动作捕捉模拟的IMU上进行训练，SetCon在13个真实数据集上使用类别名称达到了56.6%的平均零样本准确率，使用锚点达到了65.3%，而AnyMo分别为41.8%和46.7%。</p>\n<p><b>基于摘要的解读（AI 生成，未读取全文）：</b></p>\n<p><b>研究任务：</b>提出SetCon模型，通过选择性不变性和3D人体运动监督，实现跨可穿戴设备的零样本IMU信号与文本对齐的活动识别及动作过程理解。</p>\n<p><b>核心亮点：</b>提出SetCon，用选择性不变性替代完全不变性，保留设备相对于身体的方向信息；利用移动身体作为校准目标，由3D人体运动监督校准和表示学习；在13个真实数据集上，使用类别名称和锚点的零样本准确率分别达到56.6%和65.3%，显著优于AnyMo（41.8%和46.7%）；基于冻结编码器的语言模型可解释动作执行方式和顺序。</p>\n<p><b>分析与局限：</b>摘要提供了在13个真实数据集上的详细零样本准确率对比，证明了SetCon在保留方向信息和跨设备泛化方面的有效性。局限性方面，摘要未提供关于不同传感器噪声水平、长时间佩戴导致的传感器漂移或复杂组合动作下的具体表现数据，也未提及模型在完全未见过的身体部位上的泛化能力。</p>\n<p><b>领域归类：</b>传感器信号处理 / 多模态学习</p>\n<hr>\n</details>"
+}
