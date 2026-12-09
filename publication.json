@@ -1,17 +1,17 @@
 {
-  "run_id": "47987912490",
-  "run_attempt": "2",
-  "commit": "808f04f467902836fbde9b05a5ef961c2133bc0a",
+  "run_id": "48198350725",
+  "run_attempt": "1",
+  "commit": "ea9fae8747167e08f0a6b6c23b9b52bb683a4a9c",
   "report": {
-    "hf_count": 398,
-    "github_count": 0,
-    "page_path": "./archive/2026_W49.html",
-    "mode": "weekly",
-    "generated_at": "2026-12-08T17:25:37.140491+08:00"
+    "hf_count": 73,
+    "github_count": 15,
+    "page_path": "./archive/2026_12_09.html",
+    "mode": "daily",
+    "generated_at": "2026-12-09T08:42:19.391983+08:00"
   },
   "files": {
-    "index.html": "cad8defbc282223508cc9563f6095222d9740d4781f37c554560b4f2036706cc",
-    "archive/2026_W49.html": "ebfcffbb2e5b3e1fd38f30318e661ad07d0e956ed9562a08282a94ee25db3648",
-    "archive/2026_W49.json": "97f9dea3953754979bada077b95e3662ce70601728633bb0b563b58cbb3f5c2e"
+    "index.html": "d8769e9c45c30943758a7aaaddd86a2b5d078c4834601593d4d82e17d5fa33fe",
+    "archive/2026_12_09.html": "5f8dcae32889a5dfc50f23f74634fc7c6f9204c60145dba12691b8e72a9f98c3",
+    "archive/2026_12_09.json": "a5ca82197fc9f30f69cba9efd90509b5785b2f6084bd5ae29526fc868f3dafba"
   }
 }
